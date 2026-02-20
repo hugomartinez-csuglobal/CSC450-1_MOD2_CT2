@@ -1,0 +1,45 @@
+PROGRAM: String Input Console Application
+
+INCLUDE iostream
+INCLUDE string
+
+BEGIN main
+
+    DECLARE string firstInput
+    DECLARE string secondInput
+    DECLARE string combinedString
+
+    FOR counter from 1 to 3 DO
+
+        DISPLAY "Iteration " + counter
+
+        // Get first string with validation
+        DO
+            DISPLAY "Enter first string: "
+            READ full line into firstInput
+            IF firstInput is empty THEN
+                DISPLAY "Input cannot be empty. Please try again."
+            END IF
+        WHILE firstInput is empty
+
+        // Get second string with validation
+        DO
+            DISPLAY "Enter second string: "
+            READ full line into secondInput
+            IF secondInput is empty THEN
+                DISPLAY "Input cannot be empty. Please try again."
+            END IF
+        WHILE secondInput is empty
+
+        // Concatenate strings
+        SET combinedString = firstInput + secondInput
+
+        DISPLAY "Concatenated Result: " + combinedString
+        DISPLAY blank line
+
+    END FOR
+
+    DISPLAY "Program complete."
+
+END main
+END PROGRAM

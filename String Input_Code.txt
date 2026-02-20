@@ -1,0 +1,49 @@
+#include <iostream>
+#include <string>
+
+using namespace std;
+
+int main() {
+
+    string firstInput;
+    string secondInput;
+    string combinedString;
+
+    // Repeat the process 3 times
+    for (int i = 1; i <= 3; i++) {
+
+        cout << "Iteration " << i << endl;
+
+        // Get first string with validation
+        do {
+            cout << "Enter first string: ";
+            getline(cin, firstInput);
+
+            if (firstInput.empty()) {
+                cout << "Input cannot be empty. Please try again." << endl;
+            }
+
+        } while (firstInput.empty());
+
+        // Get second string with validation
+        do {
+            cout << "Enter second string: ";
+            getline(cin, secondInput);
+
+            if (secondInput.empty()) {
+                cout << "Input cannot be empty. Please try again." << endl;
+            }
+
+        } while (secondInput.empty());
+
+        // Concatenate with a space in between
+        combinedString = firstInput + " " + secondInput;
+
+        cout << "Concatenated Result: " << combinedString << endl;
+        cout << endl;
+    }
+
+    cout << "Program complete." << endl;
+
+    return 0;
+}
